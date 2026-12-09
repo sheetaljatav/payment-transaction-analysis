@@ -1,0 +1,401 @@
+merchant_id,merchant_name,category,city,onboarded_date,mdr_rate
+MER0001,Galaxy Gaming Zone,Entertainment,Delhi,2021-11-24,0.0181
+MER0002,Nova Water Works,Utilities & Bills,Hyderabad,2024-02-29,0.0051
+MER0003,Kaveri Fashions,Fashion,Bhopal,2020-08-28,0.0074
+MER0004,Green Petroleum,Fuel,Delhi,2020-04-28,0.0167
+MER0005,Kaveri Recharge Point,Recharge,Patna,2023-06-07,0.01
+MER0006,Nova Cafe,Food & Dining,Chennai,2020-05-12,0.0083
+MER0007,Sai Provisions,Grocery,Delhi,2023-05-14,0.0045
+MER0008,Galaxy Boutique,Fashion,Kolkata,2022-08-28,0.0196
+MER0009,Lotus Cabs,Travel,Ahmedabad,2023-09-24,0.0191
+MER0010,Prime Bites,Food & Dining,Hyderabad,2020-02-27,0.0051
+MER0011,Kaveri Gas Agency,Utilities & Bills,Mumbai,2024-10-10,0.0095
+MER0012,Om Dhaba,Food & Dining,Jaipur,2020-06-15,0.0079
+MER0013,Shree Connect,Recharge,Jaipur,2022-05-19,0.0077
+MER0014,Sai Dhaba,Food & Dining,Ahmedabad,2024-01-02,0.0086
+MER0015,Navya Gaming Zone,Entertainment,Ahmedabad,2020-09-02,0.0093
+MER0016,Lotus Connect,Recharge,Bengaluru,2023-09-11,0.0167
+MER0017,Galaxy Mobiles,Electronics,Hyderabad,2023-06-06,0.0215
+MER0018,Om Bites,Food & Dining,Kolkata,2024-04-28,0.0048
+MER0019,Sai Diagnostics,Healthcare,Pune,2022-09-08,0.0098
+MER0020,Lotus Boutique,Fashion,Chennai,2021-07-10,0.016
+MER0021,Shree Holidays,Travel,Mumbai,2024-01-01,0.0095
+MER0022,Nova Provisions,Grocery,Lucknow,2020-10-03,0.0074
+MER0023,Galaxy Apparel,Fashion,Mumbai,2023-11-28,0.007
+MER0024,Galaxy Holidays,Travel,Jaipur,2020-10-25,0.0148
+MER0025,Lotus Fuel Station,Fuel,Delhi,2023-08-12,0.0067
+MER0026,Navya Academy,Education,Bhopal,2020-03-15,0.0057
+MER0027,Nova Gas Agency,Utilities & Bills,Kolkata,2021-12-15,0.0175
+MER0028,Metro Cafe,Food & Dining,Bengaluru,2024-05-08,0.0102
+MER0029,Metro Holidays,Travel,Mumbai,2022-05-06,0.0201
+MER0030,Urban Kirana,Grocery,Chennai,2020-02-19,0.0129
+MER0031,Silver Fresh Mart,Grocery,Bengaluru,2024-07-06,0.0064
+MER0032,Nova Apparel,Fashion,Jaipur,2022-12-13,0.0075
+MER0033,Om Kirana,Grocery,Jaipur,2022-02-23,0.0199
+MER0034,Metro Supermart,Grocery,Kolkata,2024-05-14,0.0063
+MER0035,Royal Kirana,Grocery,Delhi,2022-11-21,0.0097
+MER0036,Nova Dhaba,Food & Dining,Pune,2022-12-14,0.0095
+MER0037,Shree Play Arena,Entertainment,Hyderabad,2023-05-15,0.0218
+MER0038,Silver Boutique,Fashion,Bengaluru,2020-11-10,0.0215
+MER0039,Urban Medicals,Healthcare,Kolkata,2020-07-27,0.0165
+MER0040,Royal Pharmacy,Healthcare,Hyderabad,2022-12-29,0.0082
+MER0041,Sunrise Clinic,Healthcare,Hyderabad,2023-10-16,0.0072
+MER0042,Green Kitchen,Food & Dining,Hyderabad,2024-09-25,0.0051
+MER0043,Galaxy Boutique 39,Fashion,Hyderabad,2020-01-27,0.0051
+MER0044,Sai Electronics,Electronics,Indore,2020-05-19,0.0209
+MER0045,Nova Mobiles,Electronics,Pune,2024-11-02,0.0149
+MER0046,Sai Kirana,Grocery,Mumbai,2020-11-08,0.0076
+MER0047,Green Dhaba,Food & Dining,Delhi,2022-10-20,0.0181
+MER0048,Sai Broadband,Utilities & Bills,Delhi,2022-04-30,0.0054
+MER0049,Lotus Filling Point,Fuel,Chennai,2020-10-29,0.0134
+MER0050,Royal Fashions,Fashion,Lucknow,2023-10-15,0.0075
+MER0051,Desi Kitchen,Food & Dining,Ahmedabad,2023-11-12,0.0121
+MER0052,Blue Leaf Power Services,Utilities & Bills,Patna,2021-05-21,0.0081
+MER0053,Green Gas Agency,Utilities & Bills,Mumbai,2024-02-29,0.0065
+MER0054,Metro Energy,Fuel,Pune,2022-12-25,0.0207
+MER0055,Galaxy Gaming Zone 30,Entertainment,Mumbai,2021-01-03,0.0206
+MER0056,Prime Water Works,Utilities & Bills,Kolkata,2021-04-25,0.0129
+MER0057,Sai Boutique,Fashion,Bengaluru,2020-03-15,0.0182
+MER0058,Green Boutique,Fashion,Delhi,2022-10-12,0.0076
+MER0059,Urban Fresh Mart,Grocery,Delhi,2022-08-02,0.0111
+MER0060,Metro Trends,Fashion,Indore,2020-11-20,0.0081
+MER0061,Metro Clinic,Healthcare,Mumbai,2023-02-27,0.0055
+MER0062,Ganga Power Services,Utilities & Bills,Delhi,2021-07-01,0.0116
+MER0063,Green Gas Agency 9,Utilities & Bills,Hyderabad,2020-10-29,0.0174
+MER0064,Royal Bites,Food & Dining,Bengaluru,2020-11-27,0.0174
+MER0065,Desi Broadband,Utilities & Bills,Kolkata,2022-10-07,0.012
+MER0066,Galaxy Dhaba,Food & Dining,Chennai,2024-07-24,0.012
+MER0067,Galaxy Apparel 51,Fashion,Jaipur,2022-08-05,0.0149
+MER0068,Om Broadband,Utilities & Bills,Lucknow,2023-01-22,0.0208
+MER0069,Galaxy Supermart,Grocery,Bengaluru,2024-04-03,0.0067
+MER0070,Kaveri Bites,Food & Dining,Indore,2023-03-18,0.0113
+MER0071,Blue Leaf Supermart,Grocery,Chennai,2024-01-08,0.0203
+MER0072,Navya Dhaba,Food & Dining,Indore,2022-08-24,0.0139
+MER0073,Blue Leaf Boutique,Fashion,Bengaluru,2020-08-25,0.0183
+MER0074,Nova Energy,Fuel,Mumbai,2023-04-01,0.0123
+MER0075,Prime Dhaba,Food & Dining,Kolkata,2023-06-26,0.0206
+MER0076,Sunrise Kirana,Grocery,Kochi,2022-03-16,0.02
+MER0077,Lotus Trends,Fashion,Chandigarh,2022-06-24,0.012
+MER0078,Prime Cafe,Food & Dining,Pune,2020-06-16,0.0041
+MER0079,Ganga Cinemas,Entertainment,Hyderabad,2022-04-19,0.0142
+MER0080,Ganga Events,Entertainment,Indore,2024-07-18,0.0077
+MER0081,Shree Filling Point,Fuel,Bengaluru,2020-10-19,0.0083
+MER0082,Om Water Works,Utilities & Bills,Hyderabad,2023-02-26,0.0117
+MER0083,Prime Energy,Fuel,Patna,2023-09-07,0.0121
+MER0084,Ganga Boutique,Fashion,Hyderabad,2023-07-10,0.0195
+MER0085,Royal Power Services,Utilities & Bills,Pune,2024-04-12,0.0046
+MER0086,Nova Fashions,Fashion,Mumbai,2020-12-25,0.0093
+MER0087,Blue Leaf Appliances,Electronics,Bengaluru,2021-01-04,0.0154
+MER0088,Lotus Gaming Zone,Entertainment,Hyderabad,2021-08-26,0.0152
+MER0089,Shree Gaming Zone,Entertainment,Bhopal,2020-02-22,0.0097
+MER0090,Kaveri Trends,Fashion,Jaipur,2020-01-11,0.0072
+MER0091,Green Academy,Education,Mumbai,2023-01-01,0.009
+MER0092,Kaveri Tours,Travel,Jaipur,2021-06-21,0.0201
+MER0093,Royal Appliances,Electronics,Mumbai,2024-11-01,0.0087
+MER0094,Green Tours,Travel,Mumbai,2024-03-19,0.0129
+MER0095,Galaxy Gaming Zone 65,Entertainment,Hyderabad,2023-05-06,0.021
+MER0096,Navya Recharge Point,Recharge,Hyderabad,2024-01-16,0.0061
+MER0097,Lotus Petroleum,Fuel,Delhi,2021-03-30,0.0197
+MER0098,Lotus Trends 39,Fashion,Bengaluru,2023-06-14,0.0174
+MER0099,Nova Travels,Travel,Bhopal,2024-04-19,0.0127
+MER0100,Ganga Dhaba,Food & Dining,Kolkata,2020-10-11,0.0211
+MER0101,Galaxy Gas Agency,Utilities & Bills,Bengaluru,2022-08-26,0.0053
+MER0102,Urban Telecom Hub,Recharge,Chandigarh,2024-11-17,0.0194
+MER0103,Shree Clinic,Healthcare,Pune,2022-07-06,0.0076
+MER0104,Sai Digital,Electronics,Pune,2024-01-09,0.0104
+MER0105,Kaveri Trends 48,Fashion,Delhi,2020-04-13,0.0062
+MER0106,Om Digital,Electronics,Delhi,2021-09-14,0.0129
+MER0107,Metro Kitchen,Food & Dining,Mumbai,2020-04-19,0.007
+MER0108,Desi Connect,Recharge,Delhi,2023-07-13,0.0086
+MER0109,Nova Dhaba 91,Food & Dining,Hyderabad,2022-11-08,0.0051
+MER0110,Metro Play Arena,Entertainment,Delhi,2020-12-19,0.0095
+MER0111,Ganga Trends,Fashion,Mumbai,2023-12-23,0.0069
+MER0112,Urban Water Works,Utilities & Bills,Kolkata,2022-09-01,0.0163
+MER0113,Om Learning,Education,Bengaluru,2023-09-17,0.0155
+MER0114,Lotus Water Works,Utilities & Bills,Kolkata,2023-07-07,0.016
+MER0115,Ganga Broadband,Utilities & Bills,Delhi,2024-08-20,0.0162
+MER0116,Ganga Provisions,Grocery,Ahmedabad,2021-02-17,0.0059
+MER0117,Prime Fresh Mart,Grocery,Kochi,2022-06-23,0.0078
+MER0118,Navya Cabs,Travel,Delhi,2020-10-18,0.0173
+MER0119,Galaxy Fashions,Fashion,Chennai,2023-01-22,0.0127
+MER0120,Sai Power Services,Utilities & Bills,Ahmedabad,2021-10-16,0.0153
+MER0121,Lotus Fashions,Fashion,Hyderabad,2023-02-02,0.005
+MER0122,Prime Bites 60,Food & Dining,Delhi,2020-05-14,0.011
+MER0123,Sunrise Play Arena,Entertainment,Delhi,2021-11-15,0.0119
+MER0124,Prime Pharmacy,Healthcare,Kolkata,2022-04-12,0.0165
+MER0125,Metro Recharge Point,Recharge,Hyderabad,2020-01-06,0.0204
+MER0126,Sunrise Cafe,Food & Dining,Lucknow,2020-08-28,0.0143
+MER0127,Silver Bites,Food & Dining,Mumbai,2024-02-19,0.0177
+MER0128,Sunrise Bites,Food & Dining,Mumbai,2022-05-29,0.0156
+MER0129,Desi Institute,Education,Bengaluru,2020-04-30,0.0204
+MER0130,Blue Leaf Broadband,Utilities & Bills,Hyderabad,2020-09-09,0.0186
+MER0131,Kaveri Classes,Education,Chennai,2024-09-22,0.0085
+MER0132,Sunrise Medicals,Healthcare,Mumbai,2020-11-03,0.008
+MER0133,Navya Cafe,Food & Dining,Chennai,2024-02-27,0.0204
+MER0134,Metro Appliances,Electronics,Jaipur,2021-03-19,0.0148
+MER0135,Green Boutique 7,Fashion,Bhopal,2020-07-05,0.0121
+MER0136,Navya Electronics,Electronics,Indore,2024-02-18,0.0166
+MER0137,Sunrise Mobile Store,Recharge,Hyderabad,2020-08-07,0.0091
+MER0138,Desi Dhaba,Food & Dining,Indore,2024-01-08,0.0186
+MER0139,Metro Gaming Zone,Entertainment,Hyderabad,2023-08-19,0.0135
+MER0140,Green Cafe,Food & Dining,Mumbai,2024-11-16,0.0197
+MER0141,Urban Petroleum,Fuel,Kochi,2022-09-05,0.0156
+MER0142,Ganga Kitchen,Food & Dining,Mumbai,2024-07-29,0.0087
+MER0143,Urban Tours,Travel,Delhi,2023-03-14,0.0214
+MER0144,Sai Broadband 14,Utilities & Bills,Mumbai,2020-02-03,0.0112
+MER0145,Blue Leaf Electronics,Electronics,Hyderabad,2021-06-05,0.0178
+MER0146,Metro Telecom Hub,Recharge,Chennai,2020-01-26,0.0086
+MER0147,Navya Fuel Station,Fuel,Chennai,2024-05-09,0.0115
+MER0148,Sai Supermart,Grocery,Pune,2022-01-01,0.0173
+MER0149,Green Apparel,Fashion,Mumbai,2022-09-04,0.0165
+MER0150,Desi Cafe,Food & Dining,Delhi,2023-12-18,0.0209
+MER0151,Prime Bites 42,Food & Dining,Mumbai,2022-10-14,0.0184
+MER0152,Sunrise Kitchen,Food & Dining,Mumbai,2024-07-18,0.0098
+MER0153,Shree Bites,Food & Dining,Delhi,2024-11-18,0.0195
+MER0154,Blue Leaf Clinic,Healthcare,Patna,2020-12-29,0.0206
+MER0155,Silver Recharge Point,Recharge,Jaipur,2023-10-20,0.0212
+MER0156,Galaxy Dhaba 52,Food & Dining,Bengaluru,2020-12-06,0.0202
+MER0157,Prime Cinemas,Entertainment,Bengaluru,2023-05-24,0.0165
+MER0158,Royal Kitchen,Food & Dining,Bhopal,2022-08-26,0.0183
+MER0159,Desi Holidays,Travel,Kolkata,2024-04-08,0.0157
+MER0160,Sunrise Dhaba,Food & Dining,Lucknow,2020-11-18,0.0098
+MER0161,Green Bites,Food & Dining,Indore,2024-11-18,0.0187
+MER0162,Green Fashions,Fashion,Pune,2022-07-02,0.0081
+MER0163,Nova Filling Point,Fuel,Mumbai,2024-01-02,0.0118
+MER0164,Shree Electronics,Electronics,Delhi,2024-01-02,0.0102
+MER0165,Metro Gaming Zone 78,Entertainment,Chennai,2023-12-22,0.0071
+MER0166,Prime Kirana,Grocery,Bhopal,2021-03-13,0.0184
+MER0167,Shree Gas Agency,Utilities & Bills,Delhi,2020-12-10,0.0125
+MER0168,Silver Provisions,Grocery,Lucknow,2020-06-14,0.0135
+MER0169,Metro Provisions,Grocery,Kolkata,2024-04-21,0.013
+MER0170,Urban Bites,Food & Dining,Kolkata,2022-12-28,0.0164
+MER0171,Navya Fresh Mart,Grocery,Ahmedabad,2024-05-05,0.0072
+MER0172,Kaveri Cinemas,Entertainment,Hyderabad,2021-08-27,0.013
+MER0173,Navya Travels,Travel,Kolkata,2022-12-10,0.0087
+MER0174,Silver Broadband,Utilities & Bills,Jaipur,2020-04-12,0.0215
+MER0175,Royal Provisions,Grocery,Chennai,2023-03-17,0.0051
+MER0176,Urban Cafe,Food & Dining,Mumbai,2024-06-12,0.0207
+MER0177,Royal Holidays,Travel,Hyderabad,2023-01-27,0.0051
+MER0178,Sunrise Provisions,Grocery,Chennai,2024-03-11,0.006
+MER0179,Galaxy Kitchen,Food & Dining,Indore,2022-09-07,0.0203
+MER0180,Prime Kirana 79,Grocery,Mumbai,2022-02-25,0.0157
+MER0181,Galaxy Institute,Education,Mumbai,2020-11-26,0.0098
+MER0182,Metro Appliances 76,Electronics,Bengaluru,2021-03-13,0.0146
+MER0183,Green Provisions,Grocery,Jaipur,2023-03-29,0.007
+MER0184,Metro Appliances 89,Electronics,Hyderabad,2021-12-18,0.0052
+MER0185,Royal Diagnostics,Healthcare,Delhi,2021-11-13,0.0049
+MER0186,Desi Bites,Food & Dining,Kolkata,2022-10-02,0.0089
+MER0187,Desi Dhaba 91,Food & Dining,Hyderabad,2022-08-23,0.0072
+MER0188,Shree Recharge Point,Recharge,Chennai,2023-12-16,0.0113
+MER0189,Sai Diagnostics 44,Healthcare,Bengaluru,2024-06-10,0.0198
+MER0190,Blue Leaf Travels,Travel,Ahmedabad,2020-08-16,0.0108
+MER0191,Ganga Kitchen 70,Food & Dining,Mumbai,2020-07-15,0.0112
+MER0192,Lotus Kitchen,Food & Dining,Mumbai,2024-01-24,0.0062
+MER0193,Urban Pharmacy,Healthcare,Kolkata,2024-09-15,0.0218
+MER0194,Silver Fuel Station,Fuel,Mumbai,2022-08-26,0.0066
+MER0195,Ganga Trends 2,Fashion,Delhi,2022-10-19,0.0101
+MER0196,Shree Provisions,Grocery,Bengaluru,2023-07-26,0.021
+MER0197,Urban Kirana 38,Grocery,Chennai,2024-09-05,0.0122
+MER0198,Sai Fuel Station,Fuel,Jaipur,2021-10-05,0.0101
+MER0199,Urban Power Services,Utilities & Bills,Lucknow,2020-12-27,0.0169
+MER0200,Desi Trends,Fashion,Delhi,2024-01-11,0.0046
+MER0201,Sunrise Gas Agency,Utilities & Bills,Pune,2020-04-07,0.0098
+MER0202,Desi Events,Entertainment,Patna,2020-07-04,0.0144
+MER0203,Sunrise Water Works,Utilities & Bills,Mumbai,2023-01-22,0.0218
+MER0204,Sai Bites,Food & Dining,Jaipur,2021-07-22,0.0214
+MER0205,Ganga Institute,Education,Mumbai,2022-08-06,0.0153
+MER0206,Galaxy Supermart 32,Grocery,Hyderabad,2022-06-17,0.0101
+MER0207,Urban Travels,Travel,Kolkata,2023-08-15,0.0139
+MER0208,Royal Dhaba,Food & Dining,Hyderabad,2020-11-03,0.0208
+MER0209,Om Petroleum,Fuel,Chennai,2022-12-18,0.016
+MER0210,Galaxy Cabs,Travel,Mumbai,2023-09-10,0.0067
+MER0211,Blue Leaf Dhaba,Food & Dining,Pune,2022-07-14,0.0215
+MER0212,Nova Tours,Travel,Hyderabad,2021-07-08,0.0202
+MER0213,Desi Travels,Travel,Lucknow,2024-06-12,0.0079
+MER0214,Urban Mobiles,Electronics,Hyderabad,2020-08-22,0.0158
+MER0215,Om Fresh Mart,Grocery,Hyderabad,2021-08-05,0.0198
+MER0216,Sai Dhaba 34,Food & Dining,Patna,2022-09-16,0.008
+MER0217,Kaveri Connect,Recharge,Bengaluru,2021-05-03,0.0206
+MER0218,Metro Dhaba,Food & Dining,Bengaluru,2023-03-19,0.0072
+MER0219,Ganga Digital,Electronics,Mumbai,2023-12-18,0.0104
+MER0220,Urban Cafe 94,Food & Dining,Jaipur,2022-08-11,0.021
+MER0221,Blue Leaf Play Arena,Entertainment,Mumbai,2021-09-24,0.021
+MER0222,Green Power Services,Utilities & Bills,Mumbai,2022-12-22,0.0044
+MER0223,Green Fuel Station,Fuel,Mumbai,2022-10-10,0.0196
+MER0224,Sunrise Gas Agency 48,Utilities & Bills,Pune,2024-01-02,0.0165
+MER0225,Green Tours 53,Travel,Bengaluru,2023-01-10,0.0197
+MER0226,Kaveri Connect 37,Recharge,Mumbai,2020-01-12,0.0123
+MER0227,Nova Petroleum,Fuel,Bengaluru,2021-06-14,0.0217
+MER0228,Desi Filling Point,Fuel,Hyderabad,2021-10-18,0.0175
+MER0229,Metro Petroleum,Fuel,Mumbai,2021-10-02,0.0177
+MER0230,Nova Electronics,Electronics,Mumbai,2024-03-27,0.0117
+MER0231,Galaxy Gas Agency 97,Utilities & Bills,Delhi,2020-03-14,0.0111
+MER0232,Metro Power Services,Utilities & Bills,Kolkata,2023-09-01,0.0077
+MER0233,Desi Diagnostics,Healthcare,Chennai,2021-05-18,0.005
+MER0234,Blue Leaf Connect,Recharge,Mumbai,2022-09-18,0.0202
+MER0235,Lotus Appliances,Electronics,Mumbai,2021-08-09,0.0146
+MER0236,Urban Gas Agency,Utilities & Bills,Pune,2020-05-05,0.014
+MER0237,Sunrise Dhaba 68,Food & Dining,Indore,2020-01-31,0.0101
+MER0238,Blue Leaf Medicals,Healthcare,Chandigarh,2021-12-05,0.0173
+MER0239,Lotus Petroleum 98,Fuel,Hyderabad,2024-01-21,0.0113
+MER0240,Blue Leaf Classes,Education,Bhopal,2021-09-17,0.0186
+MER0241,Shree Power Services,Utilities & Bills,Mumbai,2024-05-12,0.0054
+MER0242,Silver Filling Point,Fuel,Kolkata,2024-07-07,0.0085
+MER0243,Green Provisions 14,Grocery,Kolkata,2020-11-15,0.0091
+MER0244,Urban Broadband,Utilities & Bills,Bengaluru,2024-02-11,0.0044
+MER0245,Om Trends,Fashion,Ahmedabad,2022-12-25,0.0159
+MER0246,Lotus Cabs 26,Travel,Hyderabad,2022-09-30,0.0166
+MER0247,Sai Apparel,Fashion,Lucknow,2022-03-06,0.0114
+MER0248,Urban Bites 52,Food & Dining,Mumbai,2024-09-11,0.0183
+MER0249,Kaveri Cinemas 18,Entertainment,Mumbai,2020-08-18,0.0212
+MER0250,Green Travels,Travel,Bengaluru,2020-01-11,0.0173
+MER0251,Prime Cafe 54,Food & Dining,Mumbai,2020-02-14,0.0161
+MER0252,Green Play Arena,Entertainment,Pune,2024-05-11,0.0121
+MER0253,Sai Provisions 90,Grocery,Mumbai,2023-04-09,0.014
+MER0254,Green Kitchen 16,Food & Dining,Bengaluru,2022-07-07,0.0092
+MER0255,Shree Apparel,Fashion,Ahmedabad,2020-05-23,0.0084
+MER0256,Galaxy Cafe,Food & Dining,Hyderabad,2020-08-28,0.0045
+MER0257,Metro Diagnostics,Healthcare,Bengaluru,2024-05-22,0.0127
+MER0258,Sunrise Energy,Fuel,Mumbai,2024-04-20,0.0081
+MER0259,Silver Fuel Station 55,Fuel,Hyderabad,2023-11-22,0.0124
+MER0260,Kaveri Power Services,Utilities & Bills,Delhi,2024-04-26,0.0186
+MER0261,Blue Leaf Apparel,Fashion,Delhi,2023-07-27,0.0106
+MER0262,Shree Broadband,Utilities & Bills,Bengaluru,2023-09-20,0.0098
+MER0263,Kaveri Filling Point,Fuel,Pune,2024-02-25,0.012
+MER0264,Sai Tours,Travel,Delhi,2022-03-25,0.0129
+MER0265,Prime Electronics,Electronics,Bhopal,2020-07-10,0.0089
+MER0266,Royal Cafe,Food & Dining,Chennai,2020-08-01,0.0148
+MER0267,Sunrise Provisions 91,Grocery,Patna,2023-02-02,0.0045
+MER0268,Desi Provisions,Grocery,Chennai,2020-12-14,0.0128
+MER0269,Ganga Filling Point,Fuel,Mumbai,2021-01-06,0.0157
+MER0270,Royal Boutique,Fashion,Kolkata,2024-05-08,0.0124
+MER0271,Green Energy,Fuel,Indore,2022-07-24,0.0216
+MER0272,Ganga Holidays,Travel,Bhopal,2022-05-01,0.0068
+MER0273,Sunrise Appliances,Electronics,Hyderabad,2021-10-07,0.0122
+MER0274,Prime Gas Agency,Utilities & Bills,Mumbai,2021-04-27,0.0093
+MER0275,Desi Bites 36,Food & Dining,Kolkata,2020-08-08,0.0203
+MER0276,Silver Connect,Recharge,Pune,2024-08-15,0.0072
+MER0277,Lotus Trends 24,Fashion,Mumbai,2023-08-15,0.0134
+MER0278,Nova Cinemas,Entertainment,Delhi,2024-03-28,0.0116
+MER0279,Desi Cafe 51,Food & Dining,Mumbai,2021-06-27,0.0205
+MER0280,Metro Appliances 10,Electronics,Bengaluru,2020-07-09,0.014
+MER0281,Urban Electronics,Electronics,Chandigarh,2020-08-09,0.0124
+MER0282,Desi Cafe 18,Food & Dining,Kolkata,2024-10-23,0.0146
+MER0283,Kaveri Fashions 77,Fashion,Kolkata,2024-05-01,0.0168
+MER0284,Silver Digital,Electronics,Jaipur,2024-07-31,0.0046
+MER0285,Ganga Pharmacy,Healthcare,Delhi,2020-08-30,0.0084
+MER0286,Kaveri Travels,Travel,Chennai,2022-01-21,0.0082
+MER0287,Galaxy Fresh Mart,Grocery,Ahmedabad,2021-01-04,0.0115
+MER0288,Green Kitchen 19,Food & Dining,Delhi,2022-11-16,0.0144
+MER0289,Kaveri Recharge Point 22,Recharge,Bengaluru,2020-02-12,0.0205
+MER0290,Sai Fresh Mart,Grocery,Kolkata,2021-12-12,0.0142
+MER0291,Kaveri Broadband,Utilities & Bills,Jaipur,2022-07-22,0.0073
+MER0292,Ganga Dhaba 58,Food & Dining,Bengaluru,2021-05-05,0.0135
+MER0293,Silver Mobiles,Electronics,Chennai,2024-01-25,0.0117
+MER0294,Nova Apparel 21,Fashion,Kolkata,2020-05-12,0.0156
+MER0295,Blue Leaf Telecom Hub,Recharge,Bhopal,2024-03-12,0.0155
+MER0296,Desi Tours,Travel,Jaipur,2020-01-19,0.0159
+MER0297,Kaveri Dhaba,Food & Dining,Pune,2023-08-31,0.022
+MER0298,Sai Power Services 87,Utilities & Bills,Chennai,2023-04-09,0.0045
+MER0299,Green Kirana,Grocery,Chandigarh,2022-04-28,0.0177
+MER0300,Kaveri Academy,Education,Bengaluru,2020-03-27,0.0194
+MER0301,Ganga Fashions,Fashion,Ahmedabad,2024-05-20,0.0084
+MER0302,Prime Clinic,Healthcare,Hyderabad,2024-06-27,0.0176
+MER0303,Galaxy Events,Entertainment,Bengaluru,2023-10-12,0.0059
+MER0304,Silver Kitchen,Food & Dining,Chennai,2024-09-09,0.0138
+MER0305,Galaxy Telecom Hub,Recharge,Bengaluru,2024-05-19,0.0098
+MER0306,Sunrise Mobile Store 44,Recharge,Delhi,2024-01-27,0.0081
+MER0307,Sai Cinemas,Entertainment,Ahmedabad,2021-03-07,0.0156
+MER0308,Sunrise Digital,Electronics,Hyderabad,2024-02-04,0.0112
+MER0309,Navya Energy,Fuel,Chandigarh,2022-12-18,0.007
+MER0310,Kaveri Kirana,Grocery,Mumbai,2020-05-21,0.0149
+MER0311,Sai Classes,Education,Ahmedabad,2020-02-08,0.0131
+MER0312,Sai Bites 59,Food & Dining,Pune,2021-04-04,0.0048
+MER0313,Kaveri Filling Point 30,Fuel,Ahmedabad,2022-07-27,0.0188
+MER0314,Galaxy Play Arena,Entertainment,Indore,2024-10-07,0.0218
+MER0315,Urban Telecom Hub 14,Recharge,Jaipur,2024-04-27,0.0102
+MER0316,Green Cinemas,Entertainment,Chennai,2024-10-12,0.0218
+MER0317,Sai Events,Entertainment,Mumbai,2023-08-22,0.0219
+MER0318,Lotus Filling Point 20,Fuel,Kochi,2020-08-17,0.0124
+MER0319,Blue Leaf Power Services 34,Utilities & Bills,Delhi,2023-10-29,0.0206
+MER0320,Sunrise Provisions 71,Grocery,Mumbai,2021-11-23,0.0181
+MER0321,Galaxy Mobile Store,Recharge,Mumbai,2021-07-24,0.019
+MER0322,Silver Digital 4,Electronics,Ahmedabad,2022-08-12,0.0062
+MER0323,Kaveri Gaming Zone,Entertainment,Lucknow,2021-12-17,0.018
+MER0324,Nova Fashions 26,Fashion,Jaipur,2023-02-09,0.0083
+MER0325,Desi Electronics,Electronics,Hyderabad,2024-11-10,0.0175
+MER0326,Blue Leaf Appliances 80,Electronics,Chennai,2021-07-30,0.0082
+MER0327,Silver Recharge Point 22,Recharge,Bhopal,2021-04-26,0.0181
+MER0328,Blue Leaf Kitchen,Food & Dining,Kolkata,2024-10-12,0.0201
+MER0329,Nova Tours 30,Travel,Bengaluru,2020-06-04,0.013
+MER0330,Sunrise Fresh Mart,Grocery,Chandigarh,2024-02-25,0.0118
+MER0331,Blue Leaf Mobiles,Electronics,Kochi,2021-12-01,0.0066
+MER0332,Sunrise Tours,Travel,Chennai,2024-09-29,0.0082
+MER0333,Navya Fresh Mart 55,Grocery,Chennai,2023-10-13,0.0219
+MER0334,Desi Fuel Station,Fuel,Chandigarh,2020-09-13,0.0172
+MER0335,Sai Gaming Zone,Entertainment,Jaipur,2022-07-31,0.0178
+MER0336,Shree Events,Entertainment,Mumbai,2021-04-21,0.0187
+MER0337,Blue Leaf Energy,Fuel,Chandigarh,2020-03-19,0.0145
+MER0338,Desi Fresh Mart,Grocery,Ahmedabad,2023-01-11,0.0119
+MER0339,Nova Broadband,Utilities & Bills,Ahmedabad,2023-04-11,0.0103
+MER0340,Shree Fuel Station,Fuel,Bengaluru,2024-01-08,0.0045
+MER0341,Galaxy Play Arena 41,Entertainment,Mumbai,2023-08-17,0.0186
+MER0342,Sai Fuel Station 25,Fuel,Delhi,2022-12-31,0.0196
+MER0343,Om Power Services,Utilities & Bills,Delhi,2022-12-20,0.0102
+MER0344,Blue Leaf Energy 78,Fuel,Bengaluru,2023-01-09,0.0133
+MER0345,Om Clinic,Healthcare,Kolkata,2020-11-04,0.0144
+MER0346,Desi Tours 32,Travel,Bengaluru,2023-02-23,0.0158
+MER0347,Sunrise Supermart,Grocery,Bengaluru,2020-12-09,0.0157
+MER0348,Blue Leaf Play Arena 70,Entertainment,Delhi,2022-11-06,0.0075
+MER0349,Lotus Water Works 62,Utilities & Bills,Ahmedabad,2022-01-03,0.0164
+MER0350,Prime Petroleum,Fuel,Jaipur,2024-03-03,0.0175
+MER0351,Urban Dhaba,Food & Dining,Bengaluru,2021-10-06,0.0043
+MER0352,Prime Kirana 54,Grocery,Delhi,2020-01-13,0.0151
+MER0353,Kaveri Cinemas 79,Entertainment,Delhi,2020-07-02,0.0115
+MER0354,Metro Fresh Mart,Grocery,Kolkata,2021-01-03,0.0199
+MER0355,Nova Fashions 90,Fashion,Jaipur,2024-03-26,0.021
+MER0356,Sai Travels,Travel,Jaipur,2023-09-26,0.0145
+MER0357,Nova Provisions 96,Grocery,Indore,2024-07-22,0.0112
+MER0358,Prime Water Works 32,Utilities & Bills,Ahmedabad,2023-08-13,0.0209
+MER0359,Prime Kirana 92,Grocery,Hyderabad,2020-09-15,0.0089
+MER0360,Green Dhaba 92,Food & Dining,Delhi,2020-03-25,0.0129
+MER0361,Metro Telecom Hub 54,Recharge,Bengaluru,2022-10-09,0.0104
+MER0362,Shree Cabs,Travel,Delhi,2022-08-19,0.0068
+MER0363,Metro Recharge Point 60,Recharge,Mumbai,2022-02-12,0.0201
+MER0364,Lotus Electronics,Electronics,Pune,2022-11-28,0.0085
+MER0365,Sunrise Play Arena 72,Entertainment,Mumbai,2022-01-06,0.0183
+MER0366,Blue Leaf Provisions,Grocery,Pune,2021-02-27,0.0176
+MER0367,Metro Bites,Food & Dining,Lucknow,2022-11-10,0.016
+MER0368,Green Kitchen 15,Food & Dining,Hyderabad,2021-12-13,0.006
+MER0369,Lotus Provisions,Grocery,Bengaluru,2022-03-29,0.0112
+MER0370,Blue Leaf Academy,Education,Delhi,2024-01-28,0.0207
+MER0371,Silver Travels,Travel,Chennai,2022-03-23,0.0106
+MER0372,Prime Broadband,Utilities & Bills,Kochi,2024-08-18,0.0044
+MER0373,Desi Tours 86,Travel,Bengaluru,2020-09-15,0.0171
+MER0374,Nova Dhaba 55,Food & Dining,Lucknow,2023-03-16,0.0164
+MER0375,Galaxy Learning,Education,Chandigarh,2023-07-03,0.0144
+MER0376,Desi Broadband 30,Utilities & Bills,Jaipur,2020-06-22,0.0105
+MER0377,Blue Leaf Supermart 13,Grocery,Chennai,2022-11-09,0.0098
+MER0378,Green Appliances,Electronics,Delhi,2023-07-16,0.0081
+MER0379,Prime Provisions,Grocery,Mumbai,2020-04-10,0.0147
+MER0380,Green Energy 58,Fuel,Ahmedabad,2024-01-18,0.0219
+MER0381,Ganga Holidays 93,Travel,Chandigarh,2021-11-06,0.0181
+MER0382,Nova Pharmacy,Healthcare,Kolkata,2023-03-04,0.0158
+MER0383,Ganga Academy,Education,Mumbai,2021-01-27,0.0143
+MER0384,Silver Fresh Mart 9,Grocery,Mumbai,2020-09-09,0.0167
+MER0385,Silver Provisions 95,Grocery,Bengaluru,2021-12-02,0.013
+MER0386,Ganga Clinic,Healthcare,Patna,2020-09-30,0.0193
+MER0387,Metro Cabs,Travel,Mumbai,2020-08-01,0.0145
+MER0388,Green Mobiles,Electronics,Delhi,2022-10-26,0.0085
+MER0389,Metro Power Services 20,Utilities & Bills,Hyderabad,2023-01-03,0.0141
+MER0390,Desi Digital,Electronics,Mumbai,2024-07-23,0.0084
+MER0391,Navya Power Services,Utilities & Bills,Mumbai,2022-11-12,0.0136
+MER0392,Desi Learning,Education,Mumbai,2022-09-12,0.0185
+MER0393,Lotus Broadband,Utilities & Bills,Hyderabad,2022-12-02,0.0171
+MER0394,Lotus Apparel,Fashion,Delhi,2024-11-21,0.0089
+MER0395,Nova Cafe 47,Food & Dining,Mumbai,2021-10-20,0.0171
+MER0396,Metro Connect,Recharge,Hyderabad,2023-05-20,0.0062
+MER0397,Royal Broadband,Utilities & Bills,Ahmedabad,2023-07-23,0.0156
+MER0398,Royal Holidays 61,Travel,Kolkata,2020-11-09,0.0097
+MER0399,Prime Provisions 8,Grocery,Kolkata,2024-02-25,0.0151
+MER0400,Galaxy Institute 28,Education,Hyderabad,2022-01-27,0.0195

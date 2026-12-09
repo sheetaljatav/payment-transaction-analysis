@@ -1,0 +1,150 @@
+// =====================================================================
+// DAX measures for the Payment Transaction Analysis dashboard
+// Create a blank table called _Measures and add each measure to it.
+// Model: fact_transactions (many) -> dim_date, dim_customer, dim_merchant (one)
+//        rfm_customer_segments (one) -> dim_customer (one), single direction
+// =====================================================================
+
+// ---------- volume & value ----------
+Total Attempts =
+    COUNTROWS ( fact_transactions )
+
+Successful Txns =
+    CALCULATE ( [Total Attempts], fact_transactions[is_success] = 1 )
+
+Failed Txns =
+    CALCULATE ( [Total Attempts], fact_transactions[status] = "FAILED" )
+
+Success Rate % =
+    DIVIDE ( [Successful Txns], [Total Attempts] )
+
+GMV =
+    CALCULATE ( SUM ( fact_transactions[amount] ), fact_transactions[is_success] = 1 )
+
+Refund Value =
+    CALCULATE ( SUM ( fact_transactions[amount] ), fact_transactions[status] = "REFUNDED" )
+
+Net GMV =
+    [GMV] - [Refund Value]
+
+Refund Rate % =
+    DIVIDE (
+        CALCULATE ( [Total Attempts], fact_transactions[status] = "REFUNDED" ),
+        [Successful Txns]
+    )
+
+Avg Ticket Size =
+    DIVIDE ( [GMV], [Successful Txns] )
+
+Fee Revenue =
+    SUM ( fact_transactions[mdr_fee] )
+
+Failed Value (Lost GMV) =
+    CALCULATE ( SUM ( fact_transactions[amount] ), fact_transactions[status] = "FAILED" )
+
+Active Customers =
+    CALCULATE ( DISTINCTCOUNT ( fact_transactions[customer_id] ), fact_transactions[is_success] = 1 )
+
+Avg Latency (sec) =
+    DIVIDE ( AVERAGE ( fact_transactions[processing_time_ms] ), 1000 )
+
+// ---------- time intelligence (dim_date marked as date table) ----------
+GMV PM =
+    CALCULATE ( [GMV], DATEADD ( dim_date[date_key], -1, MONTH ) )
+
+GMV MoM % =
+    DIVIDE ( [GMV] - [GMV PM], [GMV PM] )
+
+GMV MTD =
+    TOTALMTD ( [GMV], dim_date[date_key] )
+
+GMV YTD =
+    TOTALYTD ( [GMV], dim_date[date_key] )
+
+GMV 7D Rolling Avg =
+    AVERAGEX (
+        DATESINPERIOD ( dim_date[date_key], MAX ( dim_date[date_key] ), -7, DAY ),
+        [GMV]
+    )
+
+Success Rate PM =
+    CALCULATE ( [Success Rate %], DATEADD ( dim_date[date_key], -1, MONTH ) )
+
+Success Rate Change (pp) =
+    ( [Success Rate %] - [Success Rate PM] ) * 100
+
+// ---------- payment mix ----------
+Share of Attempts % =
+    DIVIDE (
+        [Total Attempts],
+        CALCULATE ( [Total Attempts], REMOVEFILTERS ( fact_transactions[payment_method] ) )
+    )
+
+UPI Share % =
+    DIVIDE (
+        CALCULATE ( [Total Attempts], fact_transactions[payment_method] = "UPI" ),
+        [Total Attempts]
+    )
+
+// ---------- failures ----------
+Failure Rate % =
+    DIVIDE ( [Failed Txns], [Total Attempts] )
+
+System Failures =
+    CALCULATE (
+        [Failed Txns],
+        fact_transactions[failure_reason]
+            IN { "Bank Server Unavailable", "Transaction Timeout", "Session Expired" }
+    )
+
+System Failure Share % =
+    DIVIDE ( [System Failures], [Failed Txns] )
+
+Success Rate vs Overall (pp) =
+    ( [Success Rate %]
+        - CALCULATE ( [Success Rate %], REMOVEFILTERS ( fact_transactions[issuing_bank] ) ) ) * 100
+
+// ---------- fraud ----------
+Fraud Txns =
+    CALCULATE ( [Total Attempts], fact_transactions[is_fraud] = 1 )
+
+Fraud Rate % =
+    DIVIDE ( [Fraud Txns], [Successful Txns] )
+
+Fraud Value =
+    CALCULATE ( SUM ( fact_transactions[amount] ), fact_transactions[is_fraud] = 1 )
+
+Fraud (bps of GMV) =
+    DIVIDE ( [Fraud Value], [GMV] ) * 10000
+
+Fraud Lift =
+    DIVIDE (
+        [Fraud Rate %],
+        CALCULATE ( [Fraud Rate %], ALLSELECTED ( fact_transactions ) )
+    )
+
+// ---------- customers ----------
+Txns per Customer =
+    DIVIDE ( [Successful Txns], [Active Customers] )
+
+New Customers (joined in period) =
+    CALCULATE (
+        DISTINCTCOUNT ( dim_customer[customer_id] ),
+        FILTER (
+            dim_customer,
+            dim_customer[signup_date] >= MIN ( dim_date[date_key] )
+                && dim_customer[signup_date] <= MAX ( dim_date[date_key] )
+        )
+    )
+
+Top 10% Customer GMV Share % =
+    VAR TopN = ROUNDUP ( DISTINCTCOUNT ( fact_transactions[customer_id] ) * 0.1, 0 )
+    VAR TopCustomers =
+        TOPN ( TopN, VALUES ( fact_transactions[customer_id] ), [GMV], DESC )
+    RETURN
+        DIVIDE ( CALCULATE ( [GMV], TopCustomers ), [GMV] )
+
+// ---------- dynamic titles ----------
+Title Overview =
+    "GMV " & FORMAT ( [GMV] / 1e7, "₹0.00" ) & " Cr  ·  Success rate "
+        & FORMAT ( [Success Rate %], "0.0%" )

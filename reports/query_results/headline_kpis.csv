@@ -1,0 +1,2 @@
+total_attempts,successful_txns,success_rate_pct,gmv_inr,net_gmv_inr,avg_ticket_inr,fee_revenue_inr,active_customers,active_merchants,failed_value_inr
+99880,91441,91.55,291799993.0,285362313.0,3191.0,3579123.0,7060,400,30461774.0

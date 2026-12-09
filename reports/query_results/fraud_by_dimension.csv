@@ -1,0 +1,28 @@
+dimension,value,txns,fraud_txns,fraud_rate_pct,lift
+Account age,< 30 days,4949,39,0.788,2.94
+Account age,30+ days,86492,206,0.238,0.89
+Amount,>= 15k,4168,49,1.176,4.39
+Amount,5k-15k,8626,23,0.267,1.0
+Amount,< 5k,78647,173,0.22,0.82
+Category,Electronics,6090,41,0.673,2.51
+Category,Travel,8869,37,0.417,1.56
+Category,Education,2460,7,0.285,1.06
+Category,Grocery,10063,27,0.268,1.0
+Category,Entertainment,10693,28,0.262,0.98
+Category,Utilities & Bills,10700,27,0.252,0.94
+Category,Healthcare,2396,6,0.25,0.93
+Category,Recharge,6907,16,0.232,0.86
+Category,Food & Dining,19720,36,0.183,0.68
+Category,Fashion,8170,14,0.171,0.64
+Category,Fuel,5373,6,0.112,0.42
+Device,Web,16750,77,0.46,1.72
+Device,Unknown,724,3,0.414,1.55
+Device,iOS,16469,38,0.231,0.86
+Device,Android,57498,127,0.221,0.82
+Payment method,Credit Card,12016,57,0.474,1.77
+Payment method,Net Banking,6226,22,0.353,1.32
+Payment method,Debit Card,14313,35,0.245,0.91
+Payment method,UPI,53922,122,0.226,0.84
+Payment method,Wallet,4964,9,0.181,0.68
+Time of day,00-05 (late night),2662,22,0.826,3.08
+Time of day,05-24,88779,223,0.251,0.94

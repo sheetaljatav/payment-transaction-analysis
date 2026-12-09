@@ -1,0 +1,9 @@
+issuing_bank,attempts,success_rate_pct,vs_overall_pp
+Bank F,9111,88.14,-3.42
+Bank H,5165,91.5,-0.05
+Bank A,22049,91.66,0.11
+Bank D,12856,91.75,0.2
+Bank B,17766,91.84,0.29
+Bank E,10927,92.02,0.47
+Bank C,14951,92.23,0.68
+Bank G,7055,92.4,0.85

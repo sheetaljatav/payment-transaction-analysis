@@ -1,0 +1,28 @@
+payment_method,failure_reason,failures,pct_of_method_failures,value_lost_inr,rank_in_method
+Credit Card,Card Declined by Issuer,287,26.2,2047013.0,1
+Credit Card,Incorrect OTP,250,22.8,1730126.0,2
+Credit Card,Risk Declined,232,21.1,1649336.0,3
+Credit Card,Credit Limit Exceeded,180,16.4,837054.0,4
+Credit Card,Transaction Timeout,142,12.9,965900.0,5
+Credit Card,Bank Server Unavailable,6,0.5,33756.0,6
+Debit Card,Insufficient Funds,477,32.7,1893451.0,1
+Debit Card,Incorrect OTP,360,24.7,1861883.0,2
+Debit Card,Card Declined by Issuer,266,18.2,1121732.0,3
+Debit Card,Transaction Timeout,219,15.0,1021436.0,4
+Debit Card,Risk Declined,136,9.3,456493.0,5
+Debit Card,Bank Server Unavailable,1,0.1,1078.0,6
+Net Banking,Bank Server Unavailable,345,32.2,2622376.0,1
+Net Banking,Transaction Timeout,229,21.4,1423404.0,2
+Net Banking,Session Expired,218,20.4,1374230.0,3
+Net Banking,Insufficient Funds,146,13.6,820034.0,4
+Net Banking,User Dropped Off,132,12.3,627384.0,5
+UPI,Insufficient Funds,1083,26.2,2451581.0,1
+UPI,Incorrect UPI PIN,1069,25.9,2594696.0,2
+UPI,Bank Server Unavailable,981,23.8,2115620.0,3
+UPI,Transaction Timeout,658,15.9,1433492.0,4
+UPI,Daily Limit Exceeded,338,8.2,831402.0,5
+Wallet,Insufficient Wallet Balance,114,42.1,292830.0,1
+Wallet,Transaction Timeout,66,24.4,101815.0,2
+Wallet,Wallet KYC Incomplete,57,21.0,101847.0,3
+Wallet,Risk Declined,32,11.8,50729.0,4
+Wallet,Bank Server Unavailable,2,0.7,1077.0,5

@@ -1,0 +1,2 @@
+fraud_txns,fraud_rate_pct,fraud_value_inr,fraud_bps_of_gmv,avg_fraud_ticket_inr,avg_genuine_ticket_inr
+245,0.268,1663232.0,57.0,6789.0,3181.0

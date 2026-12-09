@@ -1,0 +1,401 @@
+merchant_rank,merchant_id,merchant_name,category,gmv_inr,cumulative_pct_gmv
+1,MER0024,Galaxy Holidays,Travel,19015584.0,6.52
+2,MER0104,Sai Digital,Electronics,18808568.0,12.96
+3,MER0177,Royal Holidays,Travel,11255816.0,16.82
+4,MER0325,Desi Electronics,Electronics,6278018.0,18.97
+5,MER0184,Metro Appliances 89,Electronics,5953424.0,21.01
+6,MER0265,Prime Electronics,Electronics,5698633.0,22.96
+7,MER0343,Om Power Services,Utilities & Bills,5544011.0,24.86
+8,MER0134,Metro Appliances,Electronics,5156360.0,26.63
+9,MER0331,Blue Leaf Mobiles,Electronics,4717999.0,28.25
+10,MER0143,Urban Tours,Travel,4464952.0,29.78
+11,MER0094,Green Tours,Travel,4245294.0,31.23
+12,MER0113,Om Learning,Education,4032976.0,32.62
+13,MER0044,Sai Electronics,Electronics,3829460.0,33.93
+14,MER0026,Navya Academy,Education,3642321.0,35.18
+15,MER0106,Om Digital,Electronics,3595645.0,36.41
+16,MER0145,Blue Leaf Electronics,Electronics,3525389.0,37.62
+17,MER0398,Royal Holidays 61,Travel,3510534.0,38.82
+18,MER0293,Silver Mobiles,Electronics,3461787.0,40.01
+19,MER0311,Sai Classes,Education,3392947.0,41.17
+20,MER0273,Sunrise Appliances,Electronics,3146481.0,42.25
+21,MER0286,Kaveri Travels,Travel,3058334.0,43.29
+22,MER0394,Lotus Apparel,Fashion,3043264.0,44.34
+23,MER0126,Sunrise Cafe,Food & Dining,2992532.0,45.36
+24,MER0245,Om Trends,Fashion,2895195.0,46.36
+25,MER0230,Nova Electronics,Electronics,2858540.0,47.34
+26,MER0296,Desi Tours,Travel,2627029.0,48.24
+27,MER0136,Navya Electronics,Electronics,2564378.0,49.11
+28,MER0264,Sai Tours,Travel,2462356.0,49.96
+29,MER0182,Metro Appliances 76,Electronics,2440738.0,50.79
+30,MER0356,Sai Travels,Travel,2321116.0,51.59
+31,MER0091,Green Academy,Education,2297563.0,52.38
+32,MER0281,Urban Electronics,Electronics,2269692.0,53.16
+33,MER0219,Ganga Digital,Electronics,2260965.0,53.93
+34,MER0322,Silver Digital 4,Electronics,2184887.0,54.68
+35,MER0131,Kaveri Classes,Education,2174978.0,55.42
+36,MER0207,Urban Travels,Travel,2062734.0,56.13
+37,MER0017,Galaxy Mobiles,Electronics,2058123.0,56.84
+38,MER0246,Lotus Cabs 26,Travel,2045259.0,57.54
+39,MER0362,Shree Cabs,Travel,2025301.0,58.23
+40,MER0346,Desi Tours 32,Travel,1928432.0,58.89
+41,MER0162,Green Fashions,Fashion,1868220.0,59.53
+42,MER0240,Blue Leaf Classes,Education,1852075.0,60.17
+43,MER0383,Ganga Academy,Education,1799396.0,60.78
+44,MER0173,Navya Travels,Travel,1711906.0,61.37
+45,MER0093,Royal Appliances,Electronics,1709810.0,61.96
+46,MER0272,Ganga Holidays,Travel,1702722.0,62.54
+47,MER0214,Urban Mobiles,Electronics,1702369.0,63.12
+48,MER0392,Desi Learning,Education,1695743.0,63.7
+49,MER0378,Green Appliances,Electronics,1619904.0,64.26
+50,MER0381,Ganga Holidays 93,Travel,1569555.0,64.8
+51,MER0308,Sunrise Digital,Electronics,1538624.0,65.32
+52,MER0375,Galaxy Learning,Education,1487683.0,65.83
+53,MER0164,Shree Electronics,Electronics,1467159.0,66.34
+54,MER0284,Silver Digital,Electronics,1465629.0,66.84
+55,MER0390,Desi Digital,Electronics,1443876.0,67.33
+56,MER0332,Sunrise Tours,Travel,1419794.0,67.82
+57,MER0045,Nova Mobiles,Electronics,1415946.0,68.31
+58,MER0129,Desi Institute,Education,1383002.0,68.78
+59,MER0364,Lotus Electronics,Electronics,1373030.0,69.25
+60,MER0388,Green Mobiles,Electronics,1363657.0,69.72
+61,MER0371,Silver Travels,Travel,1362210.0,70.19
+62,MER0210,Galaxy Cabs,Travel,1287106.0,70.63
+63,MER0029,Metro Holidays,Travel,1286407.0,71.07
+64,MER0057,Sai Boutique,Fashion,1285642.0,71.51
+65,MER0341,Galaxy Play Arena 41,Entertainment,1271663.0,71.94
+66,MER0087,Blue Leaf Appliances,Electronics,1264992.0,72.38
+67,MER0225,Green Tours 53,Travel,1264477.0,72.81
+68,MER0092,Kaveri Tours,Travel,1258504.0,73.24
+69,MER0190,Blue Leaf Travels,Travel,1133870.0,73.63
+70,MER0080,Ganga Events,Entertainment,1126757.0,74.02
+71,MER0329,Nova Tours 30,Travel,1121979.0,74.4
+72,MER0159,Desi Holidays,Travel,1087630.0,74.77
+73,MER0213,Desi Travels,Travel,1027415.0,75.13
+74,MER0400,Galaxy Institute 28,Education,1011454.0,75.47
+75,MER0195,Ganga Trends 2,Fashion,1009477.0,75.82
+76,MER0370,Blue Leaf Academy,Education,974777.0,76.15
+77,MER0326,Blue Leaf Appliances 80,Electronics,971472.0,76.49
+78,MER0181,Galaxy Institute,Education,963870.0,76.82
+79,MER0205,Ganga Institute,Education,938388.0,77.14
+80,MER0235,Lotus Appliances,Electronics,933978.0,77.46
+81,MER0373,Desi Tours 86,Travel,918942.0,77.77
+82,MER0212,Nova Tours,Travel,917655.0,78.09
+83,MER0168,Silver Provisions,Grocery,869013.0,78.38
+84,MER0280,Metro Appliances 10,Electronics,851903.0,78.68
+85,MER0021,Shree Holidays,Travel,847288.0,78.97
+86,MER0099,Nova Travels,Travel,834019.0,79.25
+87,MER0115,Ganga Broadband,Utilities & Bills,824747.0,79.54
+88,MER0277,Lotus Trends 24,Fashion,805702.0,79.81
+89,MER0065,Desi Broadband,Utilities & Bills,801771.0,80.09
+90,MER0250,Green Travels,Travel,798183.0,80.36
+91,MER0074,Nova Energy,Fuel,748149.0,80.62
+92,MER0387,Metro Cabs,Travel,746231.0,80.87
+93,MER0300,Kaveri Academy,Education,725331.0,81.12
+94,MER0122,Prime Bites 60,Food & Dining,651142.0,81.34
+95,MER0138,Desi Dhaba,Food & Dining,651047.0,81.57
+96,MER0082,Om Water Works,Utilities & Bills,644707.0,81.79
+97,MER0118,Navya Cabs,Travel,625369.0,82.0
+98,MER0089,Shree Gaming Zone,Entertainment,608552.0,82.21
+99,MER0270,Royal Boutique,Fashion,604256.0,82.42
+100,MER0234,Blue Leaf Connect,Recharge,587489.0,82.62
+101,MER0174,Silver Broadband,Utilities & Bills,575338.0,82.82
+102,MER0112,Urban Water Works,Utilities & Bills,561103.0,83.01
+103,MER0259,Silver Fuel Station 55,Fuel,556640.0,83.2
+104,MER0009,Lotus Cabs,Travel,548243.0,83.39
+105,MER0050,Royal Fashions,Fashion,536594.0,83.57
+106,MER0032,Nova Apparel,Fashion,523326.0,83.75
+107,MER0111,Ganga Trends,Fashion,505110.0,83.92
+108,MER0015,Navya Gaming Zone,Entertainment,497724.0,84.09
+109,MER0314,Galaxy Play Arena,Entertainment,485958.0,84.26
+110,MER0289,Kaveri Recharge Point 22,Recharge,483329.0,84.43
+111,MER0083,Prime Energy,Fuel,477426.0,84.59
+112,MER0101,Galaxy Gas Agency,Utilities & Bills,474393.0,84.75
+113,MER0258,Sunrise Energy,Fuel,457540.0,84.91
+114,MER0038,Silver Boutique,Fashion,446609.0,85.06
+115,MER0040,Royal Pharmacy,Healthcare,442643.0,85.21
+116,MER0303,Galaxy Events,Entertainment,439453.0,85.36
+117,MER0301,Ganga Fashions,Fashion,427400.0,85.51
+118,MER0197,Urban Kirana 38,Grocery,427172.0,85.66
+119,MER0349,Lotus Water Works 62,Utilities & Bills,420203.0,85.8
+120,MER0027,Nova Gas Agency,Utilities & Bills,419564.0,85.94
+121,MER0114,Lotus Water Works,Utilities & Bills,411445.0,86.09
+122,MER0183,Green Provisions,Grocery,403435.0,86.22
+123,MER0141,Urban Petroleum,Fuel,400792.0,86.36
+124,MER0077,Lotus Trends,Fashion,398083.0,86.5
+125,MER0060,Metro Trends,Fashion,394977.0,86.63
+126,MER0324,Nova Fashions 26,Fashion,392162.0,86.77
+127,MER0241,Shree Power Services,Utilities & Bills,391931.0,86.9
+128,MER0031,Silver Fresh Mart,Grocery,385073.0,87.03
+129,MER0193,Urban Pharmacy,Healthcare,380447.0,87.16
+130,MER0135,Green Boutique 7,Fashion,366035.0,87.29
+131,MER0063,Green Gas Agency 9,Utilities & Bills,355683.0,87.41
+132,MER0022,Nova Provisions,Grocery,354581.0,87.53
+133,MER0059,Urban Fresh Mart,Grocery,352870.0,87.65
+134,MER0163,Nova Filling Point,Fuel,349768.0,87.77
+135,MER0071,Blue Leaf Supermart,Grocery,349334.0,87.89
+136,MER0376,Desi Broadband 30,Utilities & Bills,346899.0,88.01
+137,MER0073,Blue Leaf Boutique,Fashion,344697.0,88.13
+138,MER0309,Navya Energy,Fuel,344378.0,88.25
+139,MER0268,Desi Provisions,Grocery,338438.0,88.36
+140,MER0081,Shree Filling Point,Fuel,337918.0,88.48
+141,MER0218,Metro Dhaba,Food & Dining,337051.0,88.6
+142,MER0287,Galaxy Fresh Mart,Grocery,336118.0,88.71
+143,MER0350,Prime Petroleum,Fuel,334663.0,88.83
+144,MER0261,Blue Leaf Apparel,Fashion,333954.0,88.94
+145,MER0086,Nova Fashions,Fashion,327962.0,89.05
+146,MER0043,Galaxy Boutique 39,Fashion,325187.0,89.16
+147,MER0318,Lotus Filling Point 20,Fuel,321744.0,89.27
+148,MER0397,Royal Broadband,Utilities & Bills,310868.0,89.38
+149,MER0062,Ganga Power Services,Utilities & Bills,301893.0,89.48
+150,MER0228,Desi Filling Point,Fuel,293626.0,89.59
+151,MER0399,Prime Provisions 8,Grocery,290455.0,89.68
+152,MER0084,Ganga Boutique,Fashion,289023.0,89.78
+153,MER0222,Green Power Services,Utilities & Bills,284547.0,89.88
+154,MER0294,Nova Apparel 21,Fashion,279168.0,89.98
+155,MER0231,Galaxy Gas Agency 97,Utilities & Bills,277089.0,90.07
+156,MER0255,Shree Apparel,Fashion,270646.0,90.16
+157,MER0149,Green Apparel,Fashion,264982.0,90.26
+158,MER0334,Desi Fuel Station,Fuel,263108.0,90.35
+159,MER0109,Nova Dhaba 91,Food & Dining,262993.0,90.44
+160,MER0313,Kaveri Filling Point 30,Fuel,259235.0,90.52
+161,MER0008,Galaxy Boutique,Fashion,253044.0,90.61
+162,MER0067,Galaxy Apparel 51,Fashion,252825.0,90.7
+163,MER0003,Kaveri Fashions,Fashion,252668.0,90.78
+164,MER0342,Sai Fuel Station 25,Fuel,251170.0,90.87
+165,MER0090,Kaveri Trends,Fashion,246536.0,90.95
+166,MER0023,Galaxy Apparel,Fashion,238912.0,91.04
+167,MER0011,Kaveri Gas Agency,Utilities & Bills,232825.0,91.12
+168,MER0049,Lotus Filling Point,Fuel,231305.0,91.2
+169,MER0004,Green Petroleum,Fuel,231250.0,91.28
+170,MER0355,Nova Fashions 90,Fashion,230632.0,91.35
+171,MER0102,Urban Telecom Hub,Recharge,229810.0,91.43
+172,MER0247,Sai Apparel,Fashion,225694.0,91.51
+173,MER0088,Lotus Gaming Zone,Entertainment,224819.0,91.59
+174,MER0127,Silver Bites,Food & Dining,224524.0,91.66
+175,MER0121,Lotus Fashions,Fashion,220128.0,91.74
+176,MER0323,Kaveri Gaming Zone,Entertainment,216801.0,91.81
+177,MER0203,Sunrise Water Works,Utilities & Bills,216360.0,91.89
+178,MER0053,Green Gas Agency,Utilities & Bills,211773.0,91.96
+179,MER0262,Shree Broadband,Utilities & Bills,211171.0,92.03
+180,MER0339,Nova Broadband,Utilities & Bills,209271.0,92.1
+181,MER0209,Om Petroleum,Fuel,204558.0,92.17
+182,MER0148,Sai Supermart,Grocery,204350.0,92.24
+183,MER0098,Lotus Trends 39,Fashion,203541.0,92.31
+184,MER0229,Metro Petroleum,Fuel,202838.0,92.38
+185,MER0058,Green Boutique,Fashion,201939.0,92.45
+186,MER0041,Sunrise Clinic,Healthcare,196397.0,92.52
+187,MER0194,Silver Fuel Station,Fuel,196307.0,92.59
+188,MER0232,Metro Power Services,Utilities & Bills,191382.0,92.65
+189,MER0189,Sai Diagnostics 44,Healthcare,190419.0,92.72
+190,MER0124,Prime Pharmacy,Healthcare,189519.0,92.78
+191,MER0120,Sai Power Services,Utilities & Bills,188192.0,92.85
+192,MER0271,Green Energy,Fuel,186451.0,92.91
+193,MER0208,Royal Dhaba,Food & Dining,182542.0,92.97
+194,MER0052,Blue Leaf Power Services,Utilities & Bills,180676.0,93.04
+195,MER0319,Blue Leaf Power Services 34,Utilities & Bills,180216.0,93.1
+196,MER0002,Nova Water Works,Utilities & Bills,179992.0,93.16
+197,MER0233,Desi Diagnostics,Healthcare,179539.0,93.22
+198,MER0291,Kaveri Broadband,Utilities & Bills,177950.0,93.28
+199,MER0020,Lotus Boutique,Fashion,175622.0,93.34
+200,MER0382,Nova Pharmacy,Healthcare,175505.0,93.4
+201,MER0117,Prime Fresh Mart,Grocery,175168.0,93.46
+202,MER0198,Sai Fuel Station,Fuel,170707.0,93.52
+203,MER0386,Ganga Clinic,Healthcare,168965.0,93.58
+204,MER0139,Metro Gaming Zone,Entertainment,168584.0,93.64
+205,MER0292,Ganga Dhaba 58,Food & Dining,168329.0,93.69
+206,MER0333,Navya Fresh Mart 55,Grocery,167080.0,93.75
+207,MER0167,Shree Gas Agency,Utilities & Bills,166302.0,93.81
+208,MER0147,Navya Fuel Station,Fuel,164440.0,93.87
+209,MER0366,Blue Leaf Provisions,Grocery,164407.0,93.92
+210,MER0154,Blue Leaf Clinic,Healthcare,164308.0,93.98
+211,MER0033,Om Kirana,Grocery,164156.0,94.03
+212,MER0391,Navya Power Services,Utilities & Bills,163765.0,94.09
+213,MER0105,Kaveri Trends 48,Fashion,163511.0,94.15
+214,MER0393,Lotus Broadband,Utilities & Bills,163241.0,94.2
+215,MER0103,Shree Clinic,Healthcare,162225.0,94.26
+216,MER0119,Galaxy Fashions,Fashion,161693.0,94.31
+217,MER0039,Urban Medicals,Healthcare,160512.0,94.37
+218,MER0340,Shree Fuel Station,Fuel,160004.0,94.42
+219,MER0200,Desi Trends,Fashion,159608.0,94.48
+220,MER0066,Galaxy Dhaba,Food & Dining,158960.0,94.53
+221,MER0285,Ganga Pharmacy,Healthcare,158819.0,94.59
+222,MER0345,Om Clinic,Healthcare,158073.0,94.64
+223,MER0380,Green Energy 58,Fuel,156915.0,94.69
+224,MER0144,Sai Broadband 14,Utilities & Bills,156057.0,94.75
+225,MER0068,Om Broadband,Utilities & Bills,154670.0,94.8
+226,MER0302,Prime Clinic,Healthcare,154505.0,94.85
+227,MER0260,Kaveri Power Services,Utilities & Bills,153298.0,94.91
+228,MER0085,Royal Power Services,Utilities & Bills,152389.0,94.96
+229,MER0128,Sunrise Bites,Food & Dining,152176.0,95.01
+230,MER0169,Metro Provisions,Grocery,149759.0,95.06
+231,MER0192,Lotus Kitchen,Food & Dining,149576.0,95.11
+232,MER0283,Kaveri Fashions 77,Fashion,149354.0,95.16
+233,MER0238,Blue Leaf Medicals,Healthcare,148775.0,95.22
+234,MER0056,Prime Water Works,Utilities & Bills,148692.0,95.27
+235,MER0360,Green Dhaba 92,Food & Dining,147658.0,95.32
+236,MER0357,Nova Provisions 96,Grocery,146559.0,95.37
+237,MER0097,Lotus Petroleum,Fuel,146272.0,95.42
+238,MER0132,Sunrise Medicals,Healthcare,146221.0,95.47
+239,MER0298,Sai Power Services 87,Utilities & Bills,145522.0,95.52
+240,MER0123,Sunrise Play Arena,Entertainment,142276.0,95.57
+241,MER0372,Prime Broadband,Utilities & Bills,141926.0,95.62
+242,MER0061,Metro Clinic,Healthcare,141505.0,95.66
+243,MER0051,Desi Kitchen,Food & Dining,140995.0,95.71
+244,MER0282,Desi Cafe 18,Food & Dining,139221.0,95.76
+245,MER0358,Prime Water Works 32,Utilities & Bills,138954.0,95.81
+246,MER0199,Urban Power Services,Utilities & Bills,138935.0,95.85
+247,MER0263,Kaveri Filling Point,Fuel,138356.0,95.9
+248,MER0239,Lotus Petroleum 98,Fuel,137924.0,95.95
+249,MER0337,Blue Leaf Energy,Fuel,136322.0,96.0
+250,MER0215,Om Fresh Mart,Grocery,135354.0,96.04
+251,MER0348,Blue Leaf Play Arena 70,Entertainment,134825.0,96.09
+252,MER0243,Green Provisions 14,Grocery,133817.0,96.13
+253,MER0221,Blue Leaf Play Arena,Entertainment,132695.0,96.18
+254,MER0275,Desi Bites 36,Food & Dining,132234.0,96.23
+255,MER0054,Metro Energy,Fuel,132140.0,96.27
+256,MER0224,Sunrise Gas Agency 48,Utilities & Bills,131370.0,96.32
+257,MER0096,Navya Recharge Point,Recharge,130994.0,96.36
+258,MER0244,Urban Broadband,Utilities & Bills,130724.0,96.41
+259,MER0202,Desi Events,Entertainment,130542.0,96.45
+260,MER0025,Lotus Fuel Station,Fuel,128689.0,96.49
+261,MER0201,Sunrise Gas Agency,Utilities & Bills,127501.0,96.54
+262,MER0389,Metro Power Services 20,Utilities & Bills,126805.0,96.58
+263,MER0365,Sunrise Play Arena 72,Entertainment,126601.0,96.62
+264,MER0095,Galaxy Gaming Zone 65,Entertainment,125195.0,96.67
+265,MER0242,Silver Filling Point,Fuel,124506.0,96.71
+266,MER0069,Galaxy Supermart,Grocery,123939.0,96.75
+267,MER0236,Urban Gas Agency,Utilities & Bills,123235.0,96.8
+268,MER0223,Green Fuel Station,Fuel,123213.0,96.84
+269,MER0076,Sunrise Kirana,Grocery,121957.0,96.88
+270,MER0078,Prime Cafe,Food & Dining,120681.0,96.92
+271,MER0030,Urban Kirana,Grocery,119844.0,96.96
+272,MER0227,Nova Petroleum,Fuel,118900.0,97.0
+273,MER0153,Shree Bites,Food & Dining,118827.0,97.04
+274,MER0377,Blue Leaf Supermart 13,Grocery,117469.0,97.08
+275,MER0047,Green Dhaba,Food & Dining,117258.0,97.12
+276,MER0166,Prime Kirana,Grocery,117046.0,97.16
+277,MER0274,Prime Gas Agency,Utilities & Bills,116168.0,97.2
+278,MER0269,Ganga Filling Point,Fuel,115947.0,97.24
+279,MER0133,Navya Cafe,Food & Dining,115503.0,97.28
+280,MER0046,Sai Kirana,Grocery,115204.0,97.32
+281,MER0070,Kaveri Bites,Food & Dining,113873.0,97.36
+282,MER0257,Metro Diagnostics,Healthcare,113669.0,97.4
+283,MER0010,Prime Bites,Food & Dining,113216.0,97.44
+284,MER0175,Royal Provisions,Grocery,112205.0,97.48
+285,MER0312,Sai Bites 59,Food & Dining,112017.0,97.52
+286,MER0344,Blue Leaf Energy 78,Fuel,108357.0,97.55
+287,MER0252,Green Play Arena,Entertainment,108077.0,97.59
+288,MER0037,Shree Play Arena,Entertainment,107410.0,97.63
+289,MER0206,Galaxy Supermart 32,Grocery,106434.0,97.66
+290,MER0335,Sai Gaming Zone,Entertainment,105557.0,97.7
+291,MER0130,Blue Leaf Broadband,Utilities & Bills,104546.0,97.74
+292,MER0249,Kaveri Cinemas 18,Entertainment,102602.0,97.77
+293,MER0034,Metro Supermart,Grocery,102033.0,97.81
+294,MER0048,Sai Broadband,Utilities & Bills,101424.0,97.84
+295,MER0158,Royal Kitchen,Food & Dining,99674.0,97.87
+296,MER0019,Sai Diagnostics,Healthcare,99189.0,97.91
+297,MER0140,Green Cafe,Food & Dining,99004.0,97.94
+298,MER0266,Royal Cafe,Food & Dining,98321.0,97.98
+299,MER0267,Sunrise Provisions 91,Grocery,98113.0,98.01
+300,MER0290,Sai Fresh Mart,Grocery,95449.0,98.04
+301,MER0367,Metro Bites,Food & Dining,94959.0,98.07
+302,MER0320,Sunrise Provisions 71,Grocery,93273.0,98.11
+303,MER0253,Sai Provisions 90,Grocery,91251.0,98.14
+304,MER0013,Shree Connect,Recharge,87612.0,98.17
+305,MER0321,Galaxy Mobile Store,Recharge,87031.0,98.2
+306,MER0299,Green Kirana,Grocery,84840.0,98.23
+307,MER0035,Royal Kirana,Grocery,84703.0,98.26
+308,MER0157,Prime Cinemas,Entertainment,84250.0,98.29
+309,MER0185,Royal Diagnostics,Healthcare,84049.0,98.31
+310,MER0354,Metro Fresh Mart,Grocery,83624.0,98.34
+311,MER0338,Desi Fresh Mart,Grocery,81853.0,98.37
+312,MER0007,Sai Provisions,Grocery,80157.0,98.4
+313,MER0151,Prime Bites 42,Food & Dining,79205.0,98.43
+314,MER0384,Silver Fresh Mart 9,Grocery,79121.0,98.45
+315,MER0079,Ganga Cinemas,Entertainment,78776.0,98.48
+316,MER0196,Shree Provisions,Grocery,77869.0,98.51
+317,MER0178,Sunrise Provisions,Grocery,77725.0,98.53
+318,MER0110,Metro Play Arena,Entertainment,77697.0,98.56
+319,MER0369,Lotus Provisions,Grocery,77651.0,98.59
+320,MER0170,Urban Bites,Food & Dining,77273.0,98.61
+321,MER0385,Silver Provisions 95,Grocery,76170.0,98.64
+322,MER0165,Metro Gaming Zone 78,Entertainment,75694.0,98.66
+323,MER0116,Ganga Provisions,Grocery,74541.0,98.69
+324,MER0374,Nova Dhaba 55,Food & Dining,73291.0,98.72
+325,MER0352,Prime Kirana 54,Grocery,73186.0,98.74
+326,MER0075,Prime Dhaba,Food & Dining,73042.0,98.77
+327,MER0347,Sunrise Supermart,Grocery,72652.0,98.79
+328,MER0137,Sunrise Mobile Store,Recharge,71328.0,98.81
+329,MER0316,Green Cinemas,Entertainment,70147.0,98.84
+330,MER0254,Green Kitchen 16,Food & Dining,69846.0,98.86
+331,MER0005,Kaveri Recharge Point,Recharge,67624.0,98.89
+332,MER0278,Nova Cinemas,Entertainment,67359.0,98.91
+333,MER0171,Navya Fresh Mart,Grocery,66574.0,98.93
+334,MER0036,Nova Dhaba,Food & Dining,66149.0,98.95
+335,MER0310,Kaveri Kirana,Grocery,65659.0,98.98
+336,MER0180,Prime Kirana 79,Grocery,65083.0,99.0
+337,MER0187,Desi Dhaba 91,Food & Dining,64793.0,99.02
+338,MER0160,Sunrise Dhaba,Food & Dining,63782.0,99.04
+339,MER0307,Sai Cinemas,Entertainment,63535.0,99.06
+340,MER0152,Sunrise Kitchen,Food & Dining,63107.0,99.09
+341,MER0248,Urban Bites 52,Food & Dining,61874.0,99.11
+342,MER0155,Silver Recharge Point,Recharge,61116.0,99.13
+343,MER0379,Prime Provisions,Grocery,61000.0,99.15
+344,MER0100,Ganga Dhaba,Food & Dining,60266.0,99.17
+345,MER0055,Galaxy Gaming Zone 30,Entertainment,58946.0,99.19
+346,MER0353,Kaveri Cinemas 79,Entertainment,58219.0,99.21
+347,MER0012,Om Dhaba,Food & Dining,57605.0,99.23
+348,MER0006,Nova Cafe,Food & Dining,57429.0,99.25
+349,MER0304,Silver Kitchen,Food & Dining,56610.0,99.27
+350,MER0001,Galaxy Gaming Zone,Entertainment,56138.0,99.29
+351,MER0288,Green Kitchen 19,Food & Dining,55855.0,99.31
+352,MER0172,Kaveri Cinemas,Entertainment,55315.0,99.33
+353,MER0220,Urban Cafe 94,Food & Dining,55298.0,99.35
+354,MER0226,Kaveri Connect 37,Recharge,54045.0,99.36
+355,MER0336,Shree Events,Entertainment,53945.0,99.38
+356,MER0042,Green Kitchen,Food & Dining,53833.0,99.4
+357,MER0142,Ganga Kitchen,Food & Dining,52946.0,99.42
+358,MER0359,Prime Kirana 92,Grocery,52426.0,99.44
+359,MER0216,Sai Dhaba 34,Food & Dining,51489.0,99.45
+360,MER0179,Galaxy Kitchen,Food & Dining,51156.0,99.47
+361,MER0150,Desi Cafe,Food & Dining,49989.0,99.49
+362,MER0297,Kaveri Dhaba,Food & Dining,49339.0,99.51
+363,MER0156,Galaxy Dhaba 52,Food & Dining,49279.0,99.52
+364,MER0330,Sunrise Fresh Mart,Grocery,48802.0,99.54
+365,MER0395,Nova Cafe 47,Food & Dining,48721.0,99.56
+366,MER0211,Blue Leaf Dhaba,Food & Dining,48696.0,99.57
+367,MER0028,Metro Cafe,Food & Dining,46421.0,99.59
+368,MER0279,Desi Cafe 51,Food & Dining,45749.0,99.6
+369,MER0237,Sunrise Dhaba 68,Food & Dining,45038.0,99.62
+370,MER0251,Prime Cafe 54,Food & Dining,44990.0,99.64
+371,MER0305,Galaxy Telecom Hub,Recharge,44603.0,99.65
+372,MER0368,Green Kitchen 15,Food & Dining,43015.0,99.67
+373,MER0317,Sai Events,Entertainment,42704.0,99.68
+374,MER0186,Desi Bites,Food & Dining,42140.0,99.69
+375,MER0072,Navya Dhaba,Food & Dining,42139.0,99.71
+376,MER0018,Om Bites,Food & Dining,41606.0,99.72
+377,MER0191,Ganga Kitchen 70,Food & Dining,40419.0,99.74
+378,MER0108,Desi Connect,Recharge,40351.0,99.75
+379,MER0176,Urban Cafe,Food & Dining,39907.0,99.76
+380,MER0014,Sai Dhaba,Food & Dining,39720.0,99.78
+381,MER0351,Urban Dhaba,Food & Dining,39623.0,99.79
+382,MER0328,Blue Leaf Kitchen,Food & Dining,39182.0,99.81
+383,MER0256,Galaxy Cafe,Food & Dining,39135.0,99.82
+384,MER0161,Green Bites,Food & Dining,37931.0,99.83
+385,MER0276,Silver Connect,Recharge,36248.0,99.84
+386,MER0107,Metro Kitchen,Food & Dining,35493.0,99.86
+387,MER0295,Blue Leaf Telecom Hub,Recharge,34157.0,99.87
+388,MER0146,Metro Telecom Hub,Recharge,33985.0,99.88
+389,MER0327,Silver Recharge Point 22,Recharge,33786.0,99.89
+390,MER0064,Royal Bites,Food & Dining,33513.0,99.9
+391,MER0016,Lotus Connect,Recharge,32628.0,99.91
+392,MER0204,Sai Bites,Food & Dining,32396.0,99.93
+393,MER0396,Metro Connect,Recharge,31969.0,99.94
+394,MER0361,Metro Telecom Hub 54,Recharge,30084.0,99.95
+395,MER0188,Shree Recharge Point,Recharge,29714.0,99.96
+396,MER0315,Urban Telecom Hub 14,Recharge,27068.0,99.97
+397,MER0125,Metro Recharge Point,Recharge,26538.0,99.97
+398,MER0363,Metro Recharge Point 60,Recharge,25696.0,99.98
+399,MER0306,Sunrise Mobile Store 44,Recharge,24517.0,99.99
+400,MER0217,Kaveri Connect,Recharge,22940.0,100.0

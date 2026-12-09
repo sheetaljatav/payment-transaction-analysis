@@ -1,0 +1,12 @@
+# rebuilt by python/etl.py
+data/payments.db
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+# Power BI temp files
+*.pbix.bak
+~$*

@@ -1,0 +1,6 @@
+payment_method,attempts,share_of_attempts_pct,success_rate_pct,gmv_inr,avg_ticket_inr,avg_latency_sec
+UPI,58294,58.4,92.5,119676561.0,2219.0,2.14
+Debit Card,15844,15.9,90.34,57342225.0,4006.0,1.77
+Credit Card,13161,13.2,91.3,72193012.0,6008.0,1.72
+Net Banking,7317,7.3,85.09,31631009.0,5080.0,5.44
+Wallet,5264,5.3,94.3,10957187.0,2207.0,1.75

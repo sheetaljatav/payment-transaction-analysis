@@ -1,0 +1,4 @@
+failure_type,failures,pct_of_failures,value_lost_inr
+Customer side,4206,52.4,14042288.0
+System / infrastructure,2867,35.7,11094184.0
+Issuer / risk decline,953,11.9,5325303.0

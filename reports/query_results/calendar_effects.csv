@@ -1,0 +1,5 @@
+segment,days,avg_attempts_per_day,avg_gmv_per_day_inr
+Festive season (1 Oct-15 Nov),46,454.0,1442219.0
+"Salary window (1st-5th, non-festive)",50,287.0,837693.0
+Weekend (other),78,272.0,769260.0
+Regular weekday,191,227.0,646969.0
